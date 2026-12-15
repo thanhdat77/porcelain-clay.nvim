@@ -38,12 +38,13 @@ function M.get()
     bright_cyan = "#266161",
 
     -- Syntax colors are brighter than their terminal ANSI counterparts.
-    syntax_keyword = "#3B668C",
-    syntax_function = "#286D9F",
-    syntax_method = "#185B88",
-    syntax_string = "#347C55",
-    syntax_constant = "#903B70",
-    syntax_builtin = "#247D80",
+    syntax_keyword = "#256B9D",
+    syntax_function = "#946956",
+    syntax_method = "#946956",
+    syntax_string = "#287F52",
+    syntax_constant = "#A03071",
+    syntax_builtin = "#187F83",
+    syntax_attribute = "#925174",
 
     -- Soft ceramic wash tints (12-15% mix on #FAFAF7 for diffs & diagnostics)
     diff_add = "#E6EFE7",
