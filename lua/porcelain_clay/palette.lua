@@ -38,7 +38,7 @@ function M.get()
     bright_cyan = "#266161",
 
     -- Syntax colors are brighter than their terminal ANSI counterparts.
-    syntax_keyword = "#146D70",
+    syntax_keyword = "#3B668C",
     syntax_function = "#286D9F",
     syntax_method = "#185B88",
     syntax_string = "#347C55",
